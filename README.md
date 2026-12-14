@@ -6,6 +6,8 @@
     Antes de dar esse passo, construí uma trajetória de 11 anos como empreendedor e tatuador. Gerenciar o meu próprio pequeno negócio me ensinou na prática sobre resolução de problemas, atenção aos detalhes, relacionamento com clientes e controle financeiro (gastos e lucros) — habilidades que hoje trago como diferencial para a engenharia de software.
 <p/>
 
+🛠️ Tecnologias e Ferramentas
+
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
@@ -29,11 +31,6 @@
 • 📚 Rumo ao Full-Stack: Estudando JavaScript, Git e GitHub, expandindo meus conhecimentos para atuar de ponta a ponta.
 <br>
 • 🤖 Visão de Futuro: Especialização em Inteligência Artificial, unindo desenvolvimento de software e soluções inteligentes.
-
-🛠️ Tecnologias e Ferramentas
-
-• Linguagens & Marcação: HTML5, CSS3, JavaScript
-• Versionamento: Git, GitHub
 
 📫 Vamos nos conectar?
 
