@@ -1,3 +1,8 @@
+<div align="center">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=002b36&height=180&section=header&text=Guilherme%20Nascimento&fontSize=42&fontColor=2aa198&animation=fadeIn&fontAlignY=38" width="100%" />
+
+</div>
+
 <h1>Olá, eu sou o Guilherme! 👋</h1>
 <p>
     Tenho 31 anos, moro no Rio de Janeiro e estou em transição de carreira para a área de desenvolvimento. A tecnologia sempre esteve muito presente na minha vida desde a infância, e hoje transformo essa paixão de longa data na minha nova profissão.
@@ -18,11 +23,11 @@
 
 ### 📊 Estatísticas e Métricas
 
-![Profile Details](./profile-summary-card-output/dracula/0-profile-details.svg)
-![Repos per Language](./profile-summary-card-output/dracula/1-repos-per-language.svg)
-![Most Commit Language](./profile-summary-card-output/dracula/2-most-commit-language.svg)
-![Stats](./profile-summary-card-output/dracula/3-stats.svg)
-![Productive Time](./profile-summary-card-output/dracula/4-productive-time.svg)
+![Profile Details](./profile-summary-card-output/solarized_dark/0-profile-details.svg)
+![Repos per Language](./profile-summary-card-output/solarized_dark/1-repos-per-language.svg)
+![Most Commit Language](./profile-summary-card-output/solarized_dark/2-most-commit-language.svg)
+![Stats](./profile-summary-card-output/solarized_dark/3-stats.svg)
+![Productive Time](./profile-summary-card-output/solarized_dark/4-productive-time.svg)
 
 🚀 Jornada e Objetivos
 
