@@ -14,6 +14,14 @@
 
 
 
+### 📊 Estatísticas e Métricas
+
+![Profile Details](./profile-summary-card-output/dracula/0-profile-details.svg)
+![Repos per Language](./profile-summary-card-output/dracula/1-repos-per-language.svg)
+![Most Commit Language](./profile-summary-card-output/dracula/2-most-commit-language.svg)
+![Stats](./profile-summary-card-output/dracula/3-stats.svg)
+![Productive Time](./profile-summary-card-output/dracula/4-productive-time.svg)
+
 🚀 Jornada e Objetivos
 
 • 💻 Início no Front-End: Construindo interfaces e projetos práticos para consolidar minha base na web.
@@ -30,12 +38,4 @@
 📫 Vamos nos conectar?
 
 • LinkedIn: Guilherme Nascimento (linkedin.com/in/guilherme-nascimento-1162ab440)
-
-### 📊 Estatísticas e Métricas
-
-![Profile Details](./profile-summary-card-output/dracula/0-profile-details.svg)
-![Repos per Language](./profile-summary-card-output/dracula/1-repos-per-language.svg)
-![Most Commit Language](./profile-summary-card-output/dracula/2-most-commit-language.svg)
-![Stats](./profile-summary-card-output/dracula/3-stats.svg)
-![Productive Time](./profile-summary-card-output/dracula/4-productive-time.svg)
 
